@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal de Notícias</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Portal de Notícias</h1>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Tecnologia</a></li>
+                <li><a href="#">Esportes</a></li>
+                <li><a href="#">Cultura</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <article>
+            <h2>Inteligência Artificial Transforma a Medicina</h2>
+            <p>Novos algoritmos estão ajudando médicos a diagnosticar doenças com
+                uma precisão nunca antes vista...</p>
+            <p><a href="#">Leia mais</a></p>
+        </article>
+        <article>
+            <h2>Final do Campeonato de Futebol Termina em Empate</h2>
+            <p>Em uma partida emocionante, os times rivais não conseguiram sair
+                do zero a zero, levando a decisão para os pênaltis...</p>
+            <p><a href="#">Leia mais</a></p>
+        </article>
+    </main>
+    <aside>
+        <h3>Categorias</h3>
+        <ul>
+            <li><a href="#">Tecnologia</a></li>
+            <li><a href="#">Ciência</a></li>
+            <li><a href="#">Saúde</a></li>
+        </ul>
+        <section aria-labelledby="newsletter-heading">
+            <h3 id="newsletter-heading">Assine nossa Newsletter</h3>
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>Dados do Assinante</legend>
+                    <div class="form-group">
+                        <label for="userName">Nome:</label>
+                        <input type="text" id="userName" name="userName" required aria-required="true" placeholder="Seu nome">
+                    </div>
+                    <div class="form-group">
+                        <label for="userEmail">E-mail:</label>
+                        <input type="email" id="userEmail" name="userEmail" required aria-required="true" placeholder="seu@email.com">
+                    </div>
+                </fieldset>
+                <button type="submit">Finalizar Inscrição</button>
+            </form>
+        </section>
+    </aside>
+    <footer>
+        <p>&copy; 2026 Portal de Notícias. Todos os direitos reservados.</p>
+    </footer>
+</body>
+
+</html>
